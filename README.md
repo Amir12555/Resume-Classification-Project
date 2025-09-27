@@ -27,4 +27,3 @@ Why this matters:
 
 
 This project shows how AI can help in real-world HR processes, making recruitment faster, smarter, and more efficient.
-<img width="733" height="709" alt="image" src="https://github.com/user-attachments/assets/203f2a86-2b05-4844-a120-bb9bf34edc97" />
